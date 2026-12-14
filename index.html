@@ -1,782 +1,313 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="en">
 
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
-	<!-- color of address bar in mobile browser -->
-	<meta name="theme-color" content="#28292C">
-	<!-- favicon  -->
+	<meta name="theme-color" content="#363333">
 	<link rel="shortcut icon" href="img/light/favicon.png" type="image/x-icon">
-	<!-- bootstrap css -->
-	<link rel="stylesheet" href="css/plugins/bootstrap.min.css">
-	<!-- font awesome css -->
+	<link rel="preload" href="css/webfonts/BrandonGrotW01-Light.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=block">
 	<link rel="stylesheet" href="css/plugins/font-awesome.min.css">
-	<!-- swiper css -->
-	<link rel="stylesheet" href="css/plugins/swiper.min.css">
-	<!-- fancybox css -->
 	<link rel="stylesheet" href="css/plugins/fancybox.min.css">
-	<!-- mapbox css -->
-	<link href="css/plugins/mapbox-style.css" rel='stylesheet'>
-	<!-- main css -->
 	<link rel="stylesheet" href="css/style-light.css">
-
-	<title>SeekingRoots</title>
-
+	<title>Seeking Roots | Architecture, Landscape &amp; Interior Design</title>
 </head>
 
 <body>
 
-	<div class="mry-app">
+	<!-- Sticky Header -->
+	<header class="sr-header">
+		<div class="sr-container sr-header-inner">
+			<a href="index.html" class="sr-brand">
+				<img src="img/light/logo.png" alt="Seeking Roots">
+			</a>
 
-		<!-- preloader -->
-		<div class="mry-preloader mry-active">
-			<div class="mry-preloader-content">
-				<img class="mry-logo mry-mb-20" src="img/light/favicon.png" alt="SeekingRoots">
-				<div class="mry-loader-bar">
-					<div class="mry-loader"></div>
-				</div>
-				<div class="mry-label">Please wait</div>
-			</div>
-		</div>
-		<!-- preloader end -->
-
-		<!-- top panel -->
-		<div class="mry-top-panel">
-			<div class="mry-logo-frame">
-				<a href="index.html" class="mry-default-link mry-anima-link">
-					<img class="mry-logo" src="img/light/logo.png" alt="SeekingRoots">
-				</a>
-			</div>
-
-			<!-- NEW: Desktop Navigation -->
-			<nav class="mry-desktop-menu">
-				<ul>
-					<li><a href="index.html" class="mry-anima-link">Home</a></li>
-					<li><a href="about.html" class="mry-anima-link">About</a></li>
-					<li><a href="works.html" class="mry-anima-link">Works</a></li>
-					<li><a href="publications.html" class="mry-anima-link">Publications</a></li>
-					<li><a href="contact.html" class="mry-anima-link">Contact</a></li>
+			<nav aria-label="Primary Navigation">
+				<ul class="sr-nav">
+					<li><a href="index.html" class="sr-active">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="works.html">Works</a></li>
+					<li><a href="publications.html">Publications</a></li>
+					<li><a href="contact.html">Contact</a></li>
 				</ul>
 			</nav>
 
-			<div class="mry-menu-button-frame">
-				<!-- <div class="mry-label">Menu</div> -->
-				<div class="mry-menu-btn mry-magnetic-link">
-					<div class="mry-burger mry-magnetic-object">
-						<span></span>
+			<button type="button" class="sr-burger-btn" aria-label="Open menu">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+		</div>
+	</header>
+
+	<!-- Mobile Menu -->
+	<div class="sr-mobile-menu">
+		<ul>
+			<li><a href="index.html" class="sr-active">Home</a></li>
+			<li><a href="about.html">About</a></li>
+			<li><a href="works.html">Works</a></li>
+			<li><a href="publications.html">Publications</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</ul>
+		<div class="sr-mobile-meta">
+			<p>310, Supremus Vihav, Near Iscon Atria, Gotri, Vadodara-21, India</p>
+			<p><a href="mailto:seekingroots09@gmail.com">seekingroots09@gmail.com</a></p>
+			<p><a href="tel:+919879403481">+91 987 940 3481</a></p>
+		</div>
+	</div>
+
+	<main>
+		<!-- 1. Hero 50/50 Full-Bleed Split -->
+		<section class="sr-hero">
+			<div class="sr-hero-left">
+				<h1>Spaces rooted in<br><em>context &amp; purpose</em></h1>
+				<!-- <p class="sr-hero-sub">
+					A vibrant 250 sq.ft. workspace for Elements Pharma, blending natural light, fluted glass, and
+					refined detailing — alongside landscapes and rustic interiors shaped by people and place.
+				</p> -->
+				<div class="sr-hero-actions">
+					<a href="about.html" class="sr-btn-dark">Our Story</a>
+					<!-- <a href="works.html" class="sr-text-link">All Projects</a> -->
+				</div>
+			</div>
+			<div class="sr-hero-right">
+				<img src="img/light/projects/prjct-1/Slider1New.jpg"
+					alt="Elements Pharma Workplace Design by Seeking Roots">
+			</div>
+		</section>
+
+		<!-- 2. Recent Projects 3-Slice Strip -->
+		<section class="sr-recent-band">
+			<div class="sr-container">
+				<h2>Recent Projects</h2>
+
+				<div class="sr-recent-strip">
+					<a href="projects/elementpharma.html" class="sr-recent-slice" data-title="Elements Pharma"
+						data-desc="Commercial Interior · 220 sq. ft. · Vadodara - A vibrant workspace blending natural light and fluted glass.">
+						<img src="img/light/projects/elementpharma/IMG (3).jpg"
+							alt="Elements Pharma Commercial Interior Design">
+						<div class="sr-recent-slice-label">Elements Pharma</div>
+					</a>
+					<a href="projects/keystone72.html" class="sr-recent-slice" data-title="The Retreat (Keystone 72)"
+						data-desc="Residential Interior · 2800 sq. ft. · Vadodara - Materiality, function, and refined spatial detailing.">
+						<img src="img/light/projects/keystone72/IMG (3).jpg"
+							alt="The Retreat (Keystone 72) Residential Interior">
+						<div class="sr-recent-slice-label">The Retreat (Keystone 72)</div>
+					</a>
+					<a href="projects/eastin.html" class="sr-recent-slice" data-title="Eastin Greenscape"
+						data-desc="Landscape · 4400 sq. ft. · Vadodara - A serene commercial greenscape with layered planting and vertical greens.">
+						<img src="img/light/projects/eastin/IMG (1).jpg" alt="Eastin Greenscape Landscape Project">
+						<div class="sr-recent-slice-label">Eastin Greenscape</div>
+					</a>
+				</div>
+
+				<div class="sr-recent-meta-row">
+					<div id="sr-recent-detail" class="sr-recent-detail" aria-live="polite">
+						<div id="sr-recent-detail-title" class="sr-recent-detail-title"></div>
+						<div id="sr-recent-detail-desc" class="sr-recent-detail-desc"></div>
+					</div>
+					<div class="sr-recent-cta">
+						<!-- <span class="sr-recent-counter">1/1</span> -->
+						<a href="works.html" class="sr-btn-dark">View More</a>
 					</div>
 				</div>
 			</div>
-		</div>
-		<!-- top panel end -->
+		</section>
 
-		<!-- menu -->
-		<div class="mry-menu">
-			<div class="container">
-				<div class="row justify-content-between">
-					<div class="col-md-4">
-						<nav id="mry-dynamic-menu">
-							<ul>
-								<li class="menu-item"><a href="index.html"
-										class="mry-anima-link mry-default-link">Home</a></li>
-								<li class="menu-item"><a href="about.html"
-										class="mry-anima-link mry-default-link">About</a></li>
-								<li class="menu-item"><a href="works.html"
-										class="mry-anima-link mry-default-link">Works</a></li>
-								<li class="menu-item"><a href="publications.html"
-										class="mry-anima-link mry-default-link">Publications</a>
-								<li class="menu-item"><a href="contact.html"
-										class="mry-anima-link mry-default-link">Contact</a></li>
-							</ul>
-						</nav>
-
+		<!-- 3. About Seeking Roots & Principal Architect -->
+		<section class="sr-home-about-band">
+			<div class="sr-container">
+				<div class="sr-home-about-grid">
+					<div class="sr-home-about-col">
+						<div class="sr-eyebrow">Our Core Philosophy</div>
+						<h2>About Seeking Roots</h2>
+						<p>
+							Roots are what keep us grounded and bring us back to where we belong. However huge a tree
+							stands, it relies on the strong essence of its roots. A design should bring out the very
+							essence of an individual, group, or organization, and a home should reflect the tastes of
+							its inhabitants. Our inspiration is to retain these roots in terms of shape, material, and
+							color.
+						</p>
+						<p>
+							The confluence of history with modern style is our foundation. At Seeking Roots, we discover
+							the underlying philosophy, way of living, and purpose behind every building, landscape, and
+							home décor, incorporating it into the design to give you a strong foundation to grow. We
+							provide an innovative outlook to issues of environmental and ecological concern,
+							sustainability, and energy. We enthusiastically seek out projects across varied contexts and
+							cultures to add timeless value combining art with sustainability.
+						</p>
 					</div>
-					<div class="col-md-4">
-						<div class="mry-info-box-frame">
-							<div class="mry-info-box">
-								<div class="mry-mb-20">
-									<div class="mry-label mry-mb-5">Country:</div>
-									<div class="mry-text">India</div>
-								</div>
-								<div class="mry-mb-20">
-									<div class="mry-label mry-mb-5">City:</div>
-									<div class="mry-text">Vadodara, Gujarat</div>
-								</div>
-								<div class="mry-mb-20">
-									<div class="mry-label mry-mb-5">Adress:</div>
-									<div class="mry-text">310, Supremus Vihav, Near Iscon Atria, Gotri, Vadodara-21.
-									</div>
-								</div>
-								<div class="mry-mb-20">
-									<div class="mry-label mry-mb-5">Email:</div>
-									<a class="mry-text"
-										href="mailto:SeekingRoots.inbox@mail.com">seekingroots09@gmail.com</a>
-								</div>
-								<div class="mry-mb-20">
-									<div class="mry-label mry-mb-5">Phone:</div>
-									<a class="mry-text" href="#.">+91 987 940 3481</a>
-								</div>
-							</div>
-						</div>
+
+					<div class="sr-home-about-col sr-home-about-divider">
+						<div class="sr-eyebrow">Founder &amp; Principal Architect</div>
+						<h3>LAr. Kinjal Parekh</h3>
+						<p>
+							Kinjal holds an M.Arch in Landscape Architecture from the esteemed CEPT University,
+							Ahmedabad, and completed her B.Arch from SCET, Surat. Her professional journey includes
+							working as a Landscape Architect and Architect with leading firms such as Terra Firma and
+							Oikois in Bangalore, PG Patki Architects in Mumbai, and Essteam in Surat.
+						</p>
+						<p>
+							Academically, she has been associated as an Assistant Professor with Navrachana University
+							and M.S. University, Vadodara. She is also one of the founders of the Bachelors in Landscape
+							Design program at SEDA, Vadodara.
+						</p>
+						<p>
+							A Bharatnatyam dancer, national-level Volleyball player, and an ardent traveler, Kinjal aims
+							to bring sustainable yet playful designs to the table at Seeking Roots.
+						</p>
 					</div>
 				</div>
 			</div>
-		</div>
-		<!-- menu end -->
+		</section>
 
-		<!-- project slider -->
-		<div class="transition-fade">
-			<div class="mry-content-frame" id="scroll">
-				<canvas class="mry-dots"></canvas>
+		<!-- 4. Awards & Recognitions Band (Dark Earth #5B4D43) -->
+		<section class="sr-featured-band">
+			<div class="sr-container">
+				<div class="sr-featured-row">
+					<div class="sr-featured-heading">
+						<h2>Awards &amp; Recognitions</h2>
+						<p>
+							A selection of recognitions and achievements received throughout our journey in
+							architecture, interiors and landscape design.
+						</p>
+					</div>
 
-				<div class="swiper-container mry-main-slider">
-					<div class="swiper-wrapper">
-						<div class="swiper-slide">
-
-							<!-- project -->
-							<div class="mry-project-slider-item">
-								<div class="mry-project-frame">
-									<div class="mry-cover-frame">
-										<img class="mry-project-cover mry-position-center"
-											src="img/light/projects/prjct-1/Slider1New.jpg" alt="Project"
-											data-swiper-parallax="500" data-swiper-parallax-scale="1.4">
-										<div class="mry-cover-overlay mry-gradient-overlay"></div>
-										<div class="mry-loading-curtain"></div>
-									</div>
-									<div class="mry-main-title-frame">
-										<div class="container">
-											<div class="mry-main-title" data-swiper-parallax-x="30%"
-												data-swiper-parallax-scale=".7" data-swiper-parallax-opacity="0"
-												data-swiper-parallax-duration="1000">
-												<div class="mry-subtitle mry-mb-20">Workplace Design</div>
-												<h1 class="mry-mb-30">Interior design<br><span
-														style="font-style: italic;">Сoncept</span></h1>
-												<div class="mry-text mry-mb-30"
-													style="max-width: 320px; line-height: 1.5;">
-													A vibrant 250 sq.ft. workspace for Elements Pharma, blending natural
-													light, fluted glass, and refined detailing.
-												</div>
-												<a class="mry-btn mry-default-link mry-anima-link"
-													href="./projects/elementpharma.html">Open Case</a>
-												<a class="mry-btn-text mry-default-link mry-anima-link"
-													href="works.html">All Projects</a>
-											</div>
-										</div>
-									</div>
-								</div>
+					<div class="sr-awards-tiles">
+						<div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/elev8.png" alt="Elev 8 - Architects Diary">
 							</div>
-							<!-- project end -->
-
+							<div class="sr-award-tile-year">2024</div>
+							<h3>Elev 8</h3>
+							<p>Presented work at <strong>Elev 8</strong>, organized by <strong>Architects
+									Diary</strong>, Ahmedabad.</p>
 						</div>
-						<div class="swiper-slide">
 
-							<!-- project -->
-							<div class="mry-project-slider-item">
-								<div class="mry-project-frame">
-									<div class="mry-cover-frame">
-										<img class="mry-project-cover mry-position-right"
-											src="img/light/projects/prjct-2/Slider2.jpg" alt="Project"
-											data-swiper-parallax="500" data-swiper-parallax-scale="1.4">
-										<div class="mry-cover-overlay mry-gradient-overlay"></div>
-									</div>
-									<div class="mry-main-title-frame">
-										<div class="container">
-											<div class="mry-main-title" data-swiper-parallax-x="30%"
-												data-swiper-parallax-scale=".7" data-swiper-parallax-opacity="0"
-												data-swiper-parallax-duration="1000">
-												<div class="mry-subtitle mry-mb-20">Greenscape</div>
-												<h1 class="mry-mb-30">Landscape<br><span
-														style="font-style: italic;">Project</span><span
-														class="mry-animation-el"></span></h1>
-												<div class="mry-text mry-mb-30"
-													style="max-width: 250px; line-height: 1.5;">
-													A 4000+ sq.ft. commercial greenscape in Vadodara, blending layered
-													planting, bold colors, and vertical greens into a serene hospitality
-													space.
-												</div>
-												<a class="mry-btn mry-default-link mry-anima-link"
-													href="projects/eastin.html">Open Case</a>
-												<a class="mry-btn-text mry-default-link mry-anima-link"
-													href="works.html">All Projects</a>
-											</div>
-										</div>
-									</div>
-								</div>
+						<!-- <div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/award.jpg"
+									alt="Outstanding Hospitality Landscape Design Firm of the Year">
 							</div>
-							<!-- project end -->
-
-						</div>
-						<!-- project -->
-						<!-- <div class="swiper-slide">
-
-							<div class="mry-project-slider-item">
-								<div class="mry-project-frame">
-									<div class="mry-cover-frame">
-										<img class="mry-project-cover" src="img/light/projects/prjct-3/fs/1.jpg"
-											alt="Project" data-swiper-parallax="500" data-swiper-parallax-scale="1.4">
-										<div class="mry-cover-overlay mry-gradient-overlay"></div>
-									</div>
-									<div class="mry-main-title-frame">
-										<div class="container">
-											<div class="mry-main-title" data-swiper-parallax-x="30%"
-												data-swiper-parallax-scale=".7" data-swiper-parallax-opacity="0"
-												data-swiper-parallax-duration="1000">
-												<div class="mry-subtitle mry-mb-20">Interior design</div>
-												<h1 class="mry-mb-30">Greenwell Yards<br><span
-														class="mry-border-text">Country house</span><span
-														class="mry-animation-el"></span></h1>
-												<div class="mry-text mry-mb-30">Lorem ipsum dolor sit amet, consectetur
-													adipisicing elit.<br>Adipisci distinctio iure, rerum non fugit.
-												</div>
-												<a class="mry-btn mry-default-link mry-anima-link"
-													href="project.html">Open Case</a>
-												<a class="mry-btn-text mry-default-link mry-anima-link"
-													href="works.html">All Projects</a>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-							
+							<div class="sr-award-tile-year">2022</div>
+							<h3>Outstanding Hospitality Landscape Design Firm of the Year</h3>
+							<p>Gujarat — <strong>Design Awards India.</strong></p>
 						</div> -->
-						<!-- project end -->
+
+						<!-- <div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/award.jpg"
+									alt="Promising Commercial Interior Design Firm of the Year">
+							</div>
+							<div class="sr-award-tile-year">2022</div>
+							<h3>Promising Commercial Interior Design Firm of the Year</h3>
+							<p>Gujarat — <strong>Design Awards India.</strong></p>
+						</div> -->
+
+						<div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/sr2.jpg"
+									alt="Top 25 Most Promising Women Landscape and Interior Designers">
+							</div>
+							<div class="sr-award-tile-year">2022</div>
+							<h3>Top 25 Most Promising Women Landscape &amp; Interior Designers in India</h3>
+							<p>Recognized among the <strong>Top 25</strong> - Design Awards India.</p>
+						</div>
+
+						<div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/111.jpg" alt="Best Paper Award">
+							</div>
+							<div class="sr-award-tile-year">2017</div>
+							<h3>Best Paper Award</h3>
+							<p>Best Paper Award in Art &amp; Design at the 2nd National Conference -<em>Innovating for
+									Development &amp; Sustainability</em>, Vadodara.</p>
+						</div>
+
+						<!-- <div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/goldmadel.png" alt="Gold Medal for Best Performance">
+							</div>
+							<div class="sr-award-tile-year">2010</div>
+							<h3>Gold Medal for Best Performance</h3>
+							<p>Awarded for performance across five years at <strong>South Gujarat University,
+									Surat.</strong></p>
+						</div> -->
+
+						<!-- <div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/goldmadel.png" alt="Gold Medal from IIID">
+							</div>
+							<div class="sr-award-tile-year">2010</div>
+							<h3>Gold Medal from IIID</h3>
+							<p>Awarded for cumulative performance during five years of graduation by <strong>Christopher
+									Benninger</strong>, Surat.</p>
+						</div> -->
+
+						<div class="sr-award-tile">
+							<div class="sr-award-tile-img">
+								<img src="img/light/awards/Seeking Roots_Interior Profile.png"
+									alt="Pidilite Award for Excellence in Architectural Design">
+							</div>
+							<div class="sr-award-tile-year">2009</div>
+							<h3>Pidilite Award for Excellence in Architectural Design</h3>
+							<p>Awarded by <strong>Hasmukh Patel</strong>, Ahmedabad.</p>
+						</div>
 					</div>
 				</div>
-				<!-- project slider End-->
+			</div>
+		</section>
 
-				<!-- <div class="mry-slider-pagination-frame">
-					<div class="mry-slider-pagination"></div>
-				</div> -->
+		<!-- 5. Warm Taupe CTA Band -->
+		<section class="sr-cta-band">
+			<div class="sr-container sr-cta-inner">
+				<p class="sr-cta-quote">Have a project in mind? <br>Let’s create spaces rooted in context.</p>
+				<a href="contact.html" class="sr-btn-light">start a conversation</a>
+			</div>
+		</section>
+	</main>
 
-				<div class="mry-slider-nav-panel">
-					<!-- <div class="container">
-						<div class="mry-slider-progress-bar-frame">
-							<div class="mry-slider-progress-bar">
-								<div class="mry-progress"></div>
-							</div>
-						</div>
-					</div> -->
-
-					<!--<div class="mry-slider-arrows">
-						 <div class="mry-label">Slider Navigation</div> 
-						<div class="mry-button-prev mry-magnetic-link"><span class="mry-magnetic-object"><i
-									class="fas fa-arrow-left"></i></span></div>
-						<div class="mry-button-next mry-magnetic-link"><span class="mry-magnetic-object"><i
-									class="fas fa-arrow-right"></i></span></div>
-					</div>-->
+	<!-- Footer (#363333) -->
+	<footer class="sr-footer">
+		<div class="sr-container sr-footer-inner">
+			<div class="sr-footer-brand">
+				<div class="sr-footer-brand-row">
+					<span class="sr-footer-badge">
+						<img src="img/light/favicon.png" alt="Seeking Roots">
+					</span>
+					<span class="sr-footer-wordmark">Seeking Roots</span>
 				</div>
-
-				<!-- ============================================== -->
-				<!-- ABOUT SECTION START -->
-				<!-- ============================================== -->
-				<section class="mry-about-section" style="background-color: #fcfdff; padding: 50px 0;">
-					<div class="container">
-						<div class="row">
-
-							<!-- About Seeking Roots (Left Column) -->
-							<div class="col-lg-7 mry-mb-60">
-								<div class="mry-main-title">
-									<div class="mry-subtitle mry-mb-20">Our Core Philosophy</div>
-									<h2 class="mry-mb-30">About Seeking Roots</h2>
-
-									<div class="mry-text mry-mb-20">
-										Roots are what keep us grounded and bring us back to where we belong. However
-										huge a tree stands, it relies on the strong essence of its roots. A design
-										should bring out the very essence of an individual, group, or organization, and
-										a home should reflect the tastes of its inhabitants. Our inspiration is to
-										retain these roots in terms of shape, material, and color.
-									</div>
-									<div class="mry-text">
-										The confluence of history with modern style is our foundation. At Seeking Roots,
-										we discover the underlying philosophy, way of living, and purpose behind every
-										building, landscape, and home décor, incorporating it into the design to give
-										you a strong foundation to grow. We provide an innovative outlook to issues of
-										environmental and ecological concern, sustainability, and energy. We
-										enthusiastically seek out projects across varied contexts and cultures to add
-										timeless value combining art with sustainability.
-									</div>
-								</div>
-							</div>
-
-							<!-- About Founder (Right Column) -->
-							<div class="col-lg-5">
-								<div class="mry-main-title"
-									style="padding-left: 20px; border-left: 1px solid rgba(0,0,0,0.1);">
-									<div class="mry-subtitle mry-mb-20">Founder & Principal Architect</div>
-									<h3 class="mry-mb-30">LAr. Kinjal Parekh</h3>
-
-									<div class="mry-text mry-mb-20">
-										Kinjal holds an M.Arch in Landscape Architecture from the esteemed CEPT
-										University, Ahmedabad, and completed her B.Arch from SCET, Surat. Her
-										professional journey includes working as a Landscape Architect and Architect
-										with leading firms such as Terra Firma and Oikois in Bangalore, PG Patki
-										Architects in Mumbai, and Essteam in Surat.
-									</div>
-									<div class="mry-text mry-mb-20">
-										Academically, she has been associated as an Assistant Professor with Navrachana
-										University and M.S. University, Vadodara. She is also one of the founders of the
-										Bachelors in Landscape Design program at SEDA, Vadodara.
-									</div>
-									<div class="mry-text">
-										A Bharatnatyam dancer, national-level Volleyball player, and an ardent traveler,
-										Kinjal aims to bring sustainable yet playful designs to the table at Seeking
-										Roots.
-									</div>
-								</div>
-							</div>
-
-						</div>
-					</div>
-				</section>
-				<!-- ============================================== -->
-				<!-- ABOUT SECTION END -->
-				<!-- ============================================== -->
-
-				<!-- awards & recognitions -->
-				<section class="sr-awards-section">
-
-					<div class="container">
-
-						<!-- Section Heading -->
-						<div class="sr-awards-heading">
-
-							<div class="mry-numbering mry-fo">
-								<div class="mry-subtitle">Awards & Recognitions</div>
-							</div>
-
-							<h2 class="sr-awards-title mry-fo">
-								Awards & Achievements
-							</h2>
-
-							<p class="sr-awards-intro mry-fo">
-								A selection of recognitions and achievements received
-								throughout our journey in architecture, interiors and landscape design.
-							</p>
-
-						</div>
-
-
-						<!-- Awards Grid -->
-						<div class="sr-awards-grid">
-
-							<!-- Award 1 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/elev8.png" alt="Elev 8 - Architects Diary">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2024</span>
-
-									<h3>
-										Elev 8
-									</h3>
-
-									<p>
-										Presented work at <strong>Elev 8</strong>, organized by
-										<strong>Architects Diary</strong>, Ahmedabad.
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- Award 2 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/award.jpg"
-										alt="Outstanding Hospitality Landscape Design Firm of the Year">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2022</span>
-
-									<h3>
-										Outstanding Hospitality Landscape
-										Design Firm of the Year
-									</h3>
-
-									<p>
-										Gujarat — <strong>Design Awards India.</strong>
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- Award 3 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/award.jpg"
-										alt="Promising Commercial Interior Design Firm of the Year">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2022</span>
-
-									<h3>
-										Promising Commercial Interior
-										Design Firm of the Year
-									</h3>
-
-									<p>
-										Gujarat — <strong>Design Awards India.</strong>
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- Award 4 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/sr2.jpg"
-										alt="Top 25 Most Promising Women Landscape and Interior Designers">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2022</span>
-
-									<h3>
-										Top 25 Most Promising Women
-										Landscape & Interior Designers in India
-									</h3>
-
-									<p>
-										Recognized among the <strong>Top 25</strong> —
-										Design Awards India.
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- Award 5 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/111.jpg" alt="Best Paper Award">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2017</span>
-
-									<h3>
-										Best Paper Award
-									</h3>
-
-									<p>
-										Best Paper Award in Art & Design at the 2nd National
-										Conference — <em>Innovating for Development & Sustainability</em>,
-										Vadodara.
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- Award 6 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/goldmadel.png" alt="Gold Medal for Best Performance">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2010</span>
-
-									<h3>
-										Gold Medal for Best Performance
-									</h3>
-
-									<p>
-										Awarded for performance across five years at
-										<strong>South Gujarat University, Surat.</strong>
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- Award 7 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/goldmadel.png" alt="Gold Medal from IIID">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2010</span>
-
-									<h3>
-										Gold Medal from IIID
-									</h3>
-
-									<p>
-										Awarded for cumulative performance during five years
-										of graduation by <strong>Christopher Benninger</strong>,
-										Surat.
-									</p>
-
-								</div>
-
-							</div>
-
-
-							<!-- Award 8 -->
-							<div class="sr-award-card mry-fo">
-
-								<div class="sr-award-image">
-									<img src="img/light/awards/Seeking Roots_Interior Profile.png"
-										alt="Pidilite Award for Excellence in Architectural Design">
-								</div>
-
-								<div class="sr-award-content">
-
-									<span class="sr-award-year">2009</span>
-
-									<h3>
-										Pidilite Award for Excellence
-										in Architectural Design
-									</h3>
-
-									<p>
-										Awarded by <strong>Hasmukh Patel</strong>,
-										Ahmedabad.
-									</p>
-
-								</div>
-
-							</div>
-
-						</div>
-
-					</div>
-
-				</section>
-				<!-- awards & recognitions end -->
-
-				<!-- ============================================== -->
-				<!-- RECENT PRODUCTS SECTION START -->
-				<!-- ============================================== -->
-				<section style="background-color: #ffffff; padding: 50px 0;">
-					<div class="container">
-
-						<!-- Section Heading -->
-						<div class="mry-main-title mry-title-center mry-mb-40">
-							<div class="mry-subtitle mry-mb-20">Recent Work</div>
-							<h2 class="mry-mb-20">Featured Products</h2>
-							<div class="mry-text">A glimpse into our latest sustainable and context-driven designs.
-							</div>
-						</div>
-
-						<!-- Two Products Grid -->
-						<div class="row mry-mb-40">
-
-							<!-- Product 1 -->
-							<div class="col-lg-6 mry-mb-20">
-								<a href="projects/elementpharma.html"
-									class="sr-product-card mry-default-link mry-anima-link">
-									<div class="sr-product-image-frame">
-										<!-- Replace with your actual product image path -->
-										<img src="img/light/projects/elementpharma/IMG (3).jpg" alt="Product 1">
-										<div class="sr-product-overlay">
-											<span class="sr-view-btn"><i class="fas fa-arrow-right"></i></span>
-										</div>
-									</div>
-									<div class="sr-product-info">
-										<h3>Elements Pharma</h3>
-										<div class="mry-text">Commercial Interior Design</div>
-									</div>
-								</a>
-							</div>
-
-							<!-- Product 2 -->
-							<div class="col-lg-6 mry-mb-20">
-								<a href="projects/eastin.html" class="sr-product-card mry-default-link mry-anima-link">
-									<div class="sr-product-image-frame">
-										<!-- Replace with your actual product image path -->
-										<img src="img/light/projects/eastin/IMG (1).jpg" alt="Product 2">
-										<div class="sr-product-overlay">
-											<span class="sr-view-btn"><i class="fas fa-arrow-right"></i></span>
-										</div>
-									</div>
-									<div class="sr-product-info">
-										<h3>Eastin Greenscape</h3>
-										<div class="mry-text">Landscape</div>
-									</div>
-								</a>
-							</div>
-
-						</div>
-
-						<!-- Explore All Button -->
-						<div class="mry-text-center">
-							<a href="works.html" class="mry-btn mry-default-link mry-anima-link">Explore All
-								Products</a>
-						</div>
-
-					</div>
-				</section>
-				<!-- ============================================== -->
-				<!-- RECENT PRODUCTS SECTION END -->
-				<!-- ============================================== -->
-
-				<!-- footer -->
-				<footer class="mry-footer" style="background-color: #ffffff;">
-
-					<div class="container">
-						<!-- Call to Action Section -->
-						<div class="mry-main-title mry-title-center mry-mb-40">
-							<div class="mry-subtitle mry-mb-20 mry-fo">Let’s Create Together</div>
-
-							<h2 class="mry-h1 mry-mb-20 mry-fo">
-								Have a project<span> in mind?</span>
-							</h2>
-
-							<div class="mry-text mry-mb-30 mry-fo">
-								Let’s create thoughtful spaces rooted in the land, shaped by context,
-								and designed around the people who experience them.
-							</div>
-
-							<div class="mry-fo">
-								<a href="contact.html" class="mry-anima-link mry-btn mry-btn-color mry-default-link">
-									Let’s discuss
-								</a>
-
-								<a href="works.html" class="mry-anima-link mry-btn-text mry-default-link">
-									Explore our work
-								</a>
-							</div>
-						</div>
-
-						<!-- NEW: Contact Information Section -->
-						<div class="row justify-content-center mry-fo"
-							style="text-align: center; border-top: 1px solid rgba(0,0,0,0.05); padding: 20px 0;">
-							<!-- Address -->
-							<div class="col-md-4 mry-mb-30">
-								<div class="mry-label mry-mb-10">Address</div>
-								<div class="mry-text">
-									310, Supremus Vihav, Near Iscon Atria,<br>Gotri, Vadodara-21.
-								</div>
-							</div>
-
-							<!-- Email -->
-							<div class="col-md-4 mry-mb-30">
-								<div class="mry-label mry-mb-10">Email</div>
-								<a class="mry-text" href="mailto:seekingroots09@gmail.com">seekingroots09@gmail.com</a>
-							</div>
-
-							<!-- Phone -->
-							<div class="col-md-4 mry-mb-30">
-								<div class="mry-label mry-mb-10">Phone</div>
-								<a class="mry-text" href="tel:+919879403481">+91 987 940 3481</a>
-							</div>
-						</div>
-					</div>
-
-					<!-- Copyright & Socials Bar -->
-					<div class="mry-footer-copy">
-						<div class="container">
-							<div>Copyright © Seeking Roots 2026</div>
-
-							<ul class="mry-social">
-								<!-- Phone -->
-								<li>
-									<a href="tel:+919879403481" aria-label="Phone">
-										<i class="fas fa-phone-alt"></i>
-									</a>
-								</li>
-
-								<!-- Email -->
-								<li>
-									<a href="mailto:seekingroots09@gmail.com" aria-label="Email">
-										<i class="fas fa-envelope"></i>
-									</a>
-								</li>
-
-								<!-- Website -->
-								<li>
-									<a href="https://www.seekingroots.co.in" target="_blank" aria-label="Website">
-										<i class="fas fa-globe"></i>
-									</a>
-								</li>
-
-								<!-- Instagram -->
-								<li>
-									<a href="https://www.instagram.com/seeking.roots.studio" target="_blank"
-										aria-label="Instagram">
-										<i class="fab fa-instagram"></i>
-									</a>
-								</li>
-
-								<!-- LinkedIn -->
-								<li>
-									<a href="https://www.linkedin.com/seeking-roots-studio" target="_blank"
-										aria-label="LinkedIn">
-										<i class="fab fa-linkedin-in"></i>
-									</a>
-								</li>
-							</ul>
-
-							<div>
-								By: <strong>Kinjal Parekh</strong> | Principal Architect
-							</div>
-						</div>
-					</div>
-				</footer>
-				<!-- footer end -->
-
+				<div class="sr-footer-credit">Copyright © Seeking Roots 2026 <br> By Kinjal Parekh | Principal Architect
+				</div>
+			</div>
+
+			<ul class="sr-footer-socials">
+				<li><a href="tel:+919879403481" aria-label="Phone"><i class="fas fa-phone-alt"></i></a></li>
+				<li><a href="mailto:seekingroots09@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+				</li>
+				<li><a href="https://www.seekingroots.co.in" target="_blank" aria-label="Website"><i
+							class="fas fa-globe"></i></a></li>
+				<li><a href="https://www.instagram.com/seeking.roots.studio" target="_blank" aria-label="Instagram"><i
+							class="fab fa-instagram"></i></a></li>
+				<li><a href="https://in.linkedin.com/company/seeking-roots-architects" target="_blank"
+						aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+			</ul>
+
+			<div class="sr-footer-contact">
+				<div class="sr-footer-contact-title">Get in touch</div>
+				<a class="sr-footer-email" href="mailto:seekingroots09@gmail.com">seekingroots09@gmail.com</a>
+				<div class="sr-footer-meta"><a class="sr-footer-phone" href="tel:+919879403481">+91 987 940 3481</a> ·
+					Gotri, Vadodara-21</div>
 			</div>
 		</div>
-	</div>
+	</footer>
 
-	</div>
-
-	<!-- jquery js -->
 	<script src="js/plugins/jquery.min.js"></script>
-	<!-- tween max js -->
-	<script src="js/plugins/tween-max.min.js"></script>
-	<!-- scroll magic js -->
-	<script src="js/plugins/scroll-magic.js"></script>
-	<!-- scroll magic gsap plugin js -->
-	<script src="js/plugins/scroll-magic-gsap-plugin.js"></script>
-	<!-- swiper js -->
-	<script src="js/plugins/swiper.min.js"></script>
-	<!-- isotope js -->
-	<script src="js/plugins/isotope.min.js"></script>
-	<!-- fancybox js -->
 	<script src="js/plugins/fancybox.min.js"></script>
-	<!-- mapbox js -->
-	<script src="js/plugins/mapbox.min.js"></script>
-	<!-- smooth scrollbar js -->
-	<script src="js/plugins/smooth-scrollbar.min.js"></script>
-	<!-- overscroll js -->
-	<script src="js/plugins/overscroll.min.js"></script>
-	<!-- canvas js -->
-	<script src="js/plugins/canvas.js"></script>
-	<!-- parsley js -->
-	<script src="js/plugins/parsley.min.js"></script>
-	<!-- main js -->
 	<script src="js/main.js"></script>
 
 </body>
