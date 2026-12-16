@@ -522,18 +522,19 @@ h6,
   }
 
   .sr-recent-strip {
-    gap: 6px;
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .sr-recent-slice {
-    height: 230px;
+    height: 260px;
   }
 
   .sr-recent-slice-label {
     display: block;
-    font-size: 12px;
-    line-height: 1.25;
-    padding: 6px 4px;
+    font-size: 16px;
+    line-height: 1.3;
+    padding: 10px 14px;
   }
 
   .sr-recent-meta-row {
