@@ -538,8 +538,13 @@ h6,
   }
 
   .sr-recent-meta-row {
-    min-height: 24px;
-    justify-content: flex-end;
+    min-height: 0;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .sr-recent-cta {
+    justify-content: center;
   }
 
   .sr-recent-detail {
